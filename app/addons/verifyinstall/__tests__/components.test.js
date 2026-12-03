@@ -27,8 +27,7 @@ describe('VerifyInstallResults', function () {
     { key: 'CREATE_DOCUMENT', id: 'js-test-create-doc' },
     { key: 'UPDATE_DOCUMENT', id: 'js-test-update-doc' },
     { key: 'DELETE_DOCUMENT', id: 'js-test-delete-doc' },
-    { key: 'CREATE_VIEW', id: 'js-test-create-view' },
-    { key: 'REPLICATION', id: 'js-test-replication' }
+    { key: 'CREATE_VIEW', id: 'js-test-create-view' }
   ];
 
   const testResults = {};

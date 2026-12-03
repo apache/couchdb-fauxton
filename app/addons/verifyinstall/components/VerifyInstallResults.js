@@ -65,10 +65,6 @@ export default class VerifyInstallResults extends React.Component {
             <td>Create View</td>
             <td id="js-test-create-view">{this.showTestResult(Constants.TESTS.CREATE_VIEW)}</td>
           </tr>
-          <tr>
-            <td>Replication</td>
-            <td id="js-test-replication">{this.showTestResult(Constants.TESTS.REPLICATION)}</td>
-          </tr>
         </tbody>
       </Table>
     );
