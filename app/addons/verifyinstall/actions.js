@@ -80,12 +80,6 @@ export const startVerification = () => (dispatch) => {
       });
     }, testFailed(Constants.TESTS.DELETE_DOCUMENT, dispatch))
     .then(() => {
-      return testProcess.setupReplicate().then(() => {
-        return testProcess.testReplicate().then(testPassed(Constants.TESTS.REPLICATION, dispatch));
-      });
-    }, testFailed(Constants.TESTS.CREATE_VIEW, dispatch))
-    .then(() => {}, testFailed(Constants.TESTS.REPLICATION, dispatch))
-    .then(() => {
       // now announce the tests have been ran
       dispatch({ type: ActionTypes.VERIFY_INSTALL_ALL_TESTS_COMPLETE });
 
