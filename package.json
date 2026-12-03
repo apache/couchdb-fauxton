@@ -102,17 +102,7 @@
     "whatwg-fetch": "^3.6.2",
     "yargs": "^17.5.1"
   },
-  "overrides": {
-    "nightwatch": {
-      "mocha": {
-        "serialize-javascript": "^6.0.2",
-        "js-yaml": "4.1.1"
-      }
-    },
-    "mocha": {
-      "js-yaml": "4.1.1"
-    }
-  },
+  
   "scripts": {
     "stylecheck": "eslint --ext=js,jsx .",
     "webpack:dev": "webpack --progress --color --config ./webpack.config.dev.js",
